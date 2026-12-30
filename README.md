@@ -242,3 +242,19 @@ The weekly maintenance timer (`runner-maintenance.timer`) runs `/opt/runner-main
 ## License
 
 MIT
+
+## Repository guidance (30 December 2026)
+
+Shell scripts that set up several self-hosted GitHub Actions runners on one Debian or Ubuntu machine.
+
+**Use and entrypoints**
+
+- Edit a copy of `config.env`, then `sudo ./setup-runners.sh <config>`.
+- `maintenance.sh` for upkeep and `remove-runners.sh` for removal.
+
+**Boundaries**
+
+- The scripts run as root and change Docker and systemd settings. Read them first.
+- Never commit tokens or a filled-in config.
+
+[Current state](STATEOFCODE.md) · [Contributor rules](CLAUDE.md)
